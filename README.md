@@ -8,7 +8,7 @@ I like the question that comes after a result looks convincing. Can we trust it 
 
 In a university project I compared models on about 31,900 pairs. A random split gave an ROC-AUC of about 0.94. On a separate 986-pair evaluation with constructed negatives, scores were around 0.49–0.52. I documented why transfer remained unproven, then made the analysis easier to inspect with a Python CLI, tests and CI.
 
-[Evaluation notes](https://github.com/Kweiting-Tao/tcr-epitope-predict#evaluation-summary) · [Unit tests](https://github.com/Kweiting-Tao/tcr-epitope-predict/tree/main/tests) · [GitHub Actions](https://github.com/Kweiting-Tao/tcr-epitope-predict/actions)
+[Evaluation notes](https://github.com/Kweiting-Tao/tcr-epitope-predict#evaluation-summary) · [Unit tests](https://github.com/Kweiting-Tao/tcr-epitope-predict/tree/main/tests) · [CI run · 22 Dec 2026](https://github.com/Kweiting-Tao/tcr-epitope-predict/actions/runs/50979756710)
 
 ### [Business analytics · Was the milestone late?](https://kweiting-tao.github.io/business/)
 
