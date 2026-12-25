@@ -1,23 +1,14 @@
 # Adam Lund Hedegaard
 
-Copenhagen · Data analysis, machine learning and bioinformatics
+I’m a bioinformatics MSc student at the University of Copenhagen. I submitted my thesis in December and expect to defend it in January 2027.
 
-I like the question that comes after a result looks convincing. Can we trust it for the decision in front of us?
+Most of my public code is in [tcr-epitope-predict](https://github.com/Kweiting-Tao/tcr-epitope-predict). It started as coursework. I later added a Python command-line interface, tests and a Docker build.
 
-### [AI & ML · Why I stopped leading with 0.94](https://kweiting-tao.github.io/ai/)
+I’d start with these two examples.
 
-In a university project I compared models on about 31,900 pairs. A random split gave an ROC-AUC of about 0.94. On a separate 986-pair evaluation with constructed negatives, scores were around 0.49–0.52. I documented why transfer remained unproven, then made the analysis easier to inspect with a Python CLI, tests and CI.
+- [Two tests for missing input](https://github.com/Kweiting-Tao/tcr-epitope-predict/blob/050c7fc302a62a6c204bc7d7923e912ec87c9d59/tests/test_cleaners.py#L19-L26). An empty string and a missing value should give the same result. [CI run](https://github.com/Kweiting-Tao/tcr-epitope-predict/actions/runs/50979756710)
+- [Model evaluation](https://github.com/Kweiting-Tao/tcr-epitope-predict/blob/050c7fc302a62a6c204bc7d7923e912ec87c9d59/README.md#evaluation-summary). ROC-AUC was about 0.94 on a random split and 0.49–0.52 on a separate set of 986 pairs that included constructed negatives.
 
-[Evaluation notes](https://github.com/Kweiting-Tao/tcr-epitope-predict#evaluation-summary) · [Unit tests](https://github.com/Kweiting-Tao/tcr-epitope-predict/tree/main/tests) · [CI run · 22 Dec 2026](https://github.com/Kweiting-Tao/tcr-epitope-predict/actions/runs/50979756710)
+The repository is separate from my thesis at DTU Health Tech. I’ve also worked on R&D portfolio reporting at Boehringer Ingelheim in Shanghai.
 
-### [Business analytics · Was the milestone late?](https://kweiting-tao.github.io/business/)
-
-At Boehringer Ingelheim I built Power BI and Tableau dashboards for weekly R&D reviews across four therapeutic areas. I checked changes with research, manufacturing and finance colleagues so my English briefings could distinguish a delay from an update we were still waiting for.
-
-### [Research · What does agreement between two runs prove?](https://kweiting-tao.github.io/research/)
-
-For my University of Copenhagen MSc thesis at DTU Health Tech, I traced data through a revised workflow and checked numerical outputs. In a separate Panum collaboration I handed over figures, code and an interpretation guide. The public repository above comes from coursework and a subsequent software extension.
-
-I submitted my MSc thesis in Bioinformatics in December 2026. My defence is expected in January 2027.
-
-[Personal site](https://kweiting-tao.github.io/) · [LinkedIn](https://www.linkedin.com/in/kweiting-tao/)
+[Project notes](https://kweiting-tao.github.io/) · [LinkedIn](https://www.linkedin.com/in/kweiting-tao/)
